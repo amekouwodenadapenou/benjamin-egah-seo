@@ -111,6 +111,10 @@ const I18N = {
     'quote3-text': '« Des explications simples, un rapport clair chaque mois et un vrai suivi. Notre clinique reçoit plus de demandes de rendez-vous depuis la recherche Google. »',
     'quote3-role': 'Directeur, clinique privée',
 
+    /* ---- AVIS GOOGLE ---- */
+    'review-invite': 'Vous avez travaillé avec moi ? Laissez un avis Google, cela m\'aide beaucoup.',
+    'review-btn': 'Laisser un avis Google',
+
     /* ---- FAQ ---- */
     'faq-label': 'Questions fréquentes',
     'faq-h2': 'Ce que mes clients me demandent le plus.',
@@ -270,6 +274,10 @@ const I18N = {
     'quote2-role': 'Founder, online fashion store',
     'quote3-text': '"Simple explanations, a clear monthly report and real follow-up. Our clinic receives more appointment requests from Google search."',
     'quote3-role': 'Director, private clinic',
+
+    /* ---- AVIS GOOGLE ---- */
+    'review-invite': 'Did you work with me? Leave a Google review, it helps a lot.',
+    'review-btn': 'Leave a Google review',
 
     /* ---- FAQ ---- */
     'faq-label': 'FAQ',
