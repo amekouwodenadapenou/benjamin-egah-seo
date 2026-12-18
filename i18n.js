@@ -21,7 +21,7 @@ const I18N = {
     'nav-apropos': 'À propos',
     'nav-temoignages': 'Témoignages',
     'nav-cta': 'Audit gratuit',
-    'header-name': 'EGAH Benjamin',
+    'header-name': 'BENCO',
     'header-title': 'Consultant SEO',
 
     /* ---- HERO ---- */
@@ -82,9 +82,9 @@ const I18N = {
 
     /* ---- À PROPOS ---- */
     'apropos-label': 'À propos',
-    'apropos-h2': 'Un consultant à votre écoute.',
-    'apropos-p1': 'Je m\'appelle EGAH Benjamin, consultant SEO. Je travaille avec des PME (petites et moyennes entreprises), hôtels, cliniques, écoles, boutiques en ligne et organisations qui veulent être trouvés par leurs clients, au niveau local comme à l\'international.',
-    'apropos-p2': 'Je connais vos réalités : clients qui cherchent depuis leur téléphone, échanges sur WhatsApp, concurrence qui se joue souvent sur Google Maps. Chaque stratégie part de là.',
+    'apropos-h2': 'Des consultants à votre écoute.',
+    'apropos-p1': 'Benco, un site pour des consultants SEO. Nous travaillons avec des PME (petites et moyennes entreprises), hôtels, cliniques, écoles, boutiques en ligne et organisations qui veulent être trouvés par leurs clients, au niveau local comme à l\'international.',
+    'apropos-p2': 'Nous connaissons vos réalités : clients qui cherchent depuis leur téléphone, échanges sur WhatsApp, concurrence qui se joue souvent sur Google Maps. Chaque stratégie part de là.',
     'apropos-check1': '<strong>Transparence totale.</strong> Vous savez ce que je fais, pourquoi et avec quels résultats.',
     'apropos-check2': '<strong>Priorité au mobile.</strong> Votre site est pensé d\'abord pour l\'écran du téléphone.',
     'apropos-check3': '<strong>Résultats mesurables.</strong> Positions, appels et ventes suivis chaque mois.',
@@ -183,7 +183,7 @@ const I18N = {
     'nav-apropos': 'About',
     'nav-temoignages': 'Testimonials',
     'nav-cta': 'Free Audit',
-    'header-name': 'Benjamin EGAH',
+    'header-name': 'BENCO',
     'header-title': 'SEO Consultant',
 
     /* ---- HERO ---- */
@@ -248,9 +248,9 @@ const I18N = {
 
     /* ---- À PROPOS ---- */
     'apropos-label': 'About',
-    'apropos-h2': 'A consultant who listens.',
-    'apropos-p1': 'My name is EGAH Benjamin, SEO consultant. I work with SMEs (Small and Medium-sized Enterprises), hotels, clinics, schools, online stores and organizations that want to be found by their customers, locally and internationally.',
-    'apropos-p2': 'I know your realities: customers searching from their phone, WhatsApp conversations, competition often played out on Google Maps. Every strategy starts there.',
+    'apropos-h2': 'Consultants who listen to you.',
+    'apropos-p1': 'Benco, a site for SEO consultants. We work with SMEs (Small and Medium-sized Enterprises), hotels, clinics, schools, online stores and organizations that want to be found by their customers, locally and internationally.',
+    'apropos-p2': 'We know your realities: customers searching from their phone, WhatsApp conversations, competition often played out on Google Maps. Every strategy starts there.',
     'apropos-check1': '<strong>Total transparency.</strong> You know what I do, why and with what results.',
     'apropos-check2': '<strong>Mobile first.</strong> Your site is designed first for the phone screen.',
     'apropos-check3': '<strong>Measurable results.</strong> Rankings, calls and sales tracked monthly.',
