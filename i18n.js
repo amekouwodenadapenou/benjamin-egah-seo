@@ -161,6 +161,8 @@ const I18N = {
     'footer-hours': 'Lun – Ven, 8h – 18h',
     'footer-copyright': '© 2026 Benco. Tous droits réservés.',
     'footer-legal': 'Mentions légales · Politique de confidentialité',
+    'review-invite': 'LAISSEZ UN AVIS SUR GOOGLE',
+    'review-btn': 'Laisser un avis sur Google',
   },
 
   en: {
@@ -326,6 +328,8 @@ const I18N = {
     'footer-hours': 'Mon – Fri, 8am – 6pm',
     'footer-copyright': '© 2026 Benco. All rights reserved.',
     'footer-legal': 'Legal Notice · Privacy Policy',
+    'review-invite': 'REVIEW US ON GOOGLE',
+    'review-btn': 'Leave a review on Google',
   }
 };
 
