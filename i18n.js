@@ -11,7 +11,7 @@ const I18N = {
     'mbar-cta': 'Réserver un créneau',
 
     /* ---- PAGE ---- */
-    'title': 'Consultant SEO à Lomé, Togo | Benco – Référencement Google',
+    'title': 'Benco, consultant SEO à Lomé (Togo) | Audit SEO gratuit',
     'meta-desc': 'Benco, consultants SEO : audit, SEO local, contenu et suivi pour apparaître en premier sur Google.',
 
     /* ---- NAV ---- */
@@ -170,7 +170,7 @@ const I18N = {
 
   en: {
     /* ---- PAGE ---- */
-    'title': 'SEO Consultant in Lomé, Togo | Benco – Google Ranking',
+    'title': 'Benco, SEO consultant in Lomé (Togo) | Free SEO audit',
     'meta-desc': 'Benco, SEO consultants: audit, local SEO, content and follow-up to rank first on Google.',
 
     /* ---- BANDEROLE ---- */
